@@ -395,16 +395,6 @@ export const CLIENTS: Client[] = [
       "Optimisation Google Business Profile + stratégie avis + automatisation de la prise de rendez-vous.",
     featured: false,
   },
-  {
-    slug: "bateau-alize",
-    name: "Bateau Alizé",
-    initials: "BA",
-    sector: "Cabaret flottant · Événementiel B2B",
-    location: "Paris 12e",
-    result: "Mission Mistinguett 90J — offre Green Séminaire B2B activée",
-    detail: "Audit stratégique + Mission Croissance 90J done for you.",
-    featured: false,
-  },
 ];
 
 export const PROOF_STATS = [
