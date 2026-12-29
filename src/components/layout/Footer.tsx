@@ -65,14 +65,6 @@ export function Footer() {
                   </Link>
                 </li>
               ))}
-              <li>
-                <Link
-                  href="/mission-90j"
-                  className="inline-flex min-h-11 items-center text-muted-foreground transition-colors hover:text-foreground"
-                >
-                  Mission 90J
-                </Link>
-              </li>
             </ul>
           </div>
 

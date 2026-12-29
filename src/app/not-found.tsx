@@ -19,7 +19,6 @@ export const metadata: Metadata = {
 
 const AUTRES_PAGES = [
   ...NAV_LINKS,
-  { href: "/mission-90j", label: "Mission Croissance 90J" },
 ];
 
 export default function NotFound() {

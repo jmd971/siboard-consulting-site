@@ -19,8 +19,6 @@ export const metadata: Metadata = {
   },
 };
 
-// Bateau Alizé n'a pas encore de lien public à montrer.
-const AFFICHES = CLIENTS.filter((c) => c.slug !== "bateau-alize");
 
 export default function RealisationsPage() {
   return (
@@ -105,7 +103,7 @@ function Clients() {
   return (
     <section className="container-page py-16 sm:py-20">
       <ol>
-        {AFFICHES.map((c, i) => (
+        {CLIENTS.map((c, i) => (
           <li key={c.slug} className="border-t border-rule">
             <article className="grid gap-x-10 gap-y-4 py-9 md:grid-cols-12">
               <header className="md:col-span-4">

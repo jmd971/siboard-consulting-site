@@ -75,7 +75,9 @@ Livrable écrit : carte du parcours avec les points de rupture, chiffrage de cha
 
 Deux engagements à toujours afficher ensemble : le document appartient au client et il est libre de le faire exécuter ailleurs ; le diagnostic est remboursé si les fuites identifiées ne dépassent pas son prix.
 
-**Le diagnostic n'est pas déduit d'une installation.** Le déduire reviendrait à dire que la vraie valeur est ailleurs.
+**Déduction (décision du 29/12/2026).** TPE uniquement : 950 € HT déduits de l'installation signée dans les 30 jours suivant la restitution.
+
+**Offre Démarrage** (`DEMARRAGE`) : Le Fil, Socle inclus, 2 900 € HT puis 190 € HT/mois.
 
 ### Étape 2 — Le Socle et les cinq systèmes (`SOCLE`, `MODULES`)
 
@@ -108,7 +110,7 @@ Le schéma à raconter, toujours le même : on analyse un process chez un client
 
 ### Mission Croissance 90J
 
-Inchangée. 1 500 € HT/mois × 3 mois + 80 € HT par RDV qualifié tracé, garantie de 10 RDV ou prolongation sans facturation, exclusivité sectorielle contractualisée.
+**En pause depuis le 29/12/2026** : retirée de l'accueil et du pied de page, aucune nouvelle mission. 1 500 € HT/mois × 3 mois + 80 € HT par RDV qualifié tracé, garantie de 10 RDV ou prolongation sans facturation, exclusivité sectorielle contractualisée.
 
 ⚠️ Cette offre n'a pas encore de client signé référençable publiquement. Pas de cas client nommé sur cette page : la preuve est la garantie et l'exclusivité.
 
@@ -179,7 +181,7 @@ Ils vivent dans `PORTEFEUILLE` et `SECTEURS_ACCOMPAGNES` (`src/lib/constants.ts`
 
 ⚠️ Ne jamais arrondir ni gonfler ces nombres. Ils se recomptent en trente secondes dans le gestionnaire, et un prospect qui vérifie et trouve un écart ne revient pas. Les mettre à jour quand une fiche entre ou sort du portefeuille.
 
-Le « 100 % des sites en 1ère page Google » est une affirmation du dirigeant, conservée telle quelle.
+Le « 100 % des sites en 1ère page Google » a été retiré le 29/12/2026. Ne pas le réintroduire sans requêtes et dates de relevé.
 
 ---
 

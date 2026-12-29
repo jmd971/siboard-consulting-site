@@ -23,7 +23,7 @@ function ProofBand() {
     },
     { value: `${PORTEFEUILLE.secteurs} secteurs`, label: "de la santé au bâtiment" },
     { value: `${PORTEFEUILLE.territoires} territoires`, label: PORTEFEUILLE.territoiresDetail },
-    { value: "100%", label: "des sites en 1ère page Google" },
+    { value: "3", label: "logiciels métier que nous éditons" },
   ];
 
   return (

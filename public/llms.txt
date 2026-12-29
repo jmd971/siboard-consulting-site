@@ -6,8 +6,9 @@ Siboard fait deux gestes que le marché sépare habituellement : le diagnostic (
 
 ## L'offre
 
-- [L'État des lieux](https://www.siboard-consulting.fr/etat-des-lieux) : diagnostic de process payant, point d'entrée unique. On suit le parcours réel du client, de la découverte à la facture encaissée. Livrable écrit : carte du parcours, points de rupture, chiffrage de chaque fuite en euros et en heures à partir des données du client, ordre de traitement, et ce qui est déconseillé. 1 900 € HT pour une TPE, 3 900 € HT pour une PME multi-sites, à partir de 6 500 € HT pour un groupe ou une collectivité. Le document appartient au client. Remboursé si les fuites identifiées ne dépassent pas le prix du diagnostic.
+- [L'État des lieux](https://www.siboard-consulting.fr/etat-des-lieux) : diagnostic de process payant, point d'entrée unique. On suit le parcours réel du client, de la découverte à la facture encaissée. Livrable écrit : carte du parcours, points de rupture, chiffrage de chaque fuite en euros et en heures à partir des données du client, ordre de traitement, et ce qui est déconseillé. 1 900 € HT pour une TPE, 3 900 € HT pour une PME multi-sites, à partir de 6 500 € HT pour un groupe ou une collectivité. Le document appartient au client. Remboursé si les fuites identifiées ne dépassent pas le prix du diagnostic. Pour une TPE, 950 € HT sont déduits de l’installation signée dans les 30 jours suivant la restitution.
 - [Les solutions](https://www.siboard-consulting.fr/solutions) : le Socle Siboard (fondation technique commune, 2 900 € + 190 €/mois) et cinq systèmes prescrits après diagnostic.
+  - Démarrage : Le Fil, Socle inclus. 2 900 € HT puis 190 € HT/mois.
   - L'Accueil : répondre en une minute, qualifier, poser le rendez-vous. 2 500 € (6 500 € avec agent vocal) + 90 €/mois.
   - Le Bureau : documents traités, classés et tracés sans ressaisie. À partir de 4 900 € + 90 €/mois.
   - Le Fil : relance des devis et des prospects jusqu'à la signature. 1 900 € + 90 €/mois. Option La Preuve (avis Google) 900 €.
@@ -16,7 +17,7 @@ Siboard fait deux gestes que le marché sépare habituellement : le diagnostic (
   - Logiciel métier sur mesure à partir de 15 000 € quand aucun outil du marché ne convient.
   - Formule complète (socle + trois systèmes en 90 jours) : 11 900 € + 460 €/mois.
 - [Formation IA pour les équipes](https://www.siboard-consulting.fr/formation-ia) : une journée de 7 h en présentiel dans les locaux du client en Guadeloupe, 8 participants maximum. Public : salariés d'entreprise ou agents de collectivité, tous services. Matin : prise en main de l'intelligence artificielle sur les dossiers réels des participants, écriture de demandes exploitables, pièges et données confidentielles. Après-midi : atelier de cartographie des tâches automatisables, classées et chiffrées en heures. Conçue et animée avec Digital Smart Concept Innovations. Prix non public : il dépend du nombre de sessions et du cadre, entreprise ou collectivité ; il est chiffré dans une proposition écrite après un questionnaire de recueil des besoins.
-- [Mission Croissance 90J](https://www.siboard-consulting.fr/mission-90j) : mission commerciale B2B done for you sur 90 jours, avec garantie de 10 rendez-vous qualifiés ou prolongation sans facturation.
+- [Mission Croissance 90J](https://www.siboard-consulting.fr/mission-90j) : en pause, aucune nouvelle mission ouverte pour le moment.
 - [Nos plateformes](https://www.siboard-consulting.fr/ventures) : AdamBoards (pilotage de TPE/PME : chiffres, analyse des ventes, rapports de préconisation et campagnes marketing), TransmiExpert (livret patrimonial numérique et expertise immobilière), SecureXia (conformité incendie ERP). Trois logiciels métier construits et édités par Siboard avec un expert de chaque secteur.
 
 ## Le carnet
@@ -28,7 +29,7 @@ Siboard fait deux gestes que le marché sépare habituellement : le diagnostic (
 
 ## Preuves
 
-- [Réalisations](https://www.siboard-consulting.fr/realisations) : Odyssée by Béa (zéro présence digitale à la 1ère position Google), Sacodif (3e page à la 3e position sur « expert comptable Créteil »), Évolutia Formation (1ère position Google + assistant de qualification), DFP France (prise de rendez-vous automatisée), Axecime (collecte de dossiers automatisée), Fast Computer Company.
+- [Réalisations](https://www.siboard-consulting.fr/realisations) : Odyssée by Béa (zéro présence digitale à la 1ère position Google), Sacodif (3e page à la 3e position sur « expert comptable Créteil »), Évolutia Formation (1ère position Google + assistant de qualification), DFP France (prise de rendez-vous automatisée), Axecime (portail de collecte des pièces, pilote en cours), Fast Computer Company.
 - Un institut de beauté guadeloupéen : l'analyse d'une année de caisse a identifié nommément 17 clientes dormantes représentant 3 029 € à récupérer.
 
 ## À savoir
