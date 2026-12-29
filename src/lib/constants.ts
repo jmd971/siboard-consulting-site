@@ -132,7 +132,7 @@ export const MODULES: Module[] = [
     prix: "à partir de 4 900 €",
     mensuel: "+ 90 € / mois",
     preuve:
-      "Un cabinet d’expertise immobilière : le circuit papier des lettres de mission remplacé par une saisie sur tablette avec signature à l’écran, document généré, archivé et horodaté. Axecime : la collecte d’un dossier de 78 pièces réparties en 11 catégories, transformée en portail où le client dépose et voit ce qu’il lui reste à fournir.",
+      "Un cabinet d’expertise immobilière : le circuit papier des lettres de mission remplacé par une saisie sur tablette avec signature à l’écran, document généré, archivé et horodaté. En pilote chez Axecime : un portail de collecte pour un dossier de 78 pièces réparties en 11 catégories.",
   },
   {
     slug: "fil",
@@ -175,6 +175,16 @@ export const MODULES: Module[] = [
     mensuel: "+ 90 € / mois",
   },
 ];
+
+export const DEMARRAGE = {
+  name: "Démarrage",
+  subtitle: "Le Fil, Socle inclus.",
+  description:
+    "Vos devis restent sans réponse ? Nous installons une séquence de relance écrite avec vos mots : quatre à six messages sur trois semaines, sur le canal où votre client répond. Elle s’arrête dès qu’il réagit et vous êtes prévenu.",
+  prix: "2 900 € HT",
+  mensuel: "puis 190 € HT / mois",
+  note: "Le Fil est inclus dans l’offre Démarrage. Pour les autres premiers systèmes, le prix est celui du Socle plus celui du système. TVA DOM 8,5 %.",
+} as const;
 
 export const LOGICIEL_METIER = {
   name: "Le logiciel métier",
@@ -344,9 +354,9 @@ export const CLIENTS: Client[] = [
     initials: "AX",
     sector: "Courtage financier (prêts immobiliers, assurance)",
     location: "Les Abymes, Guadeloupe",
-    result: "Processus de collecte de dossiers entièrement automatisé, zéro relance manuelle",
+    result: "Pilote en cours : portail de collecte des pièces",
     detail:
-      "Application métier sur mesure : gestion et automatisation des données clients, workflow de récupération des dossiers incomplets, relances automatiques + SEO + Google Business Profile.",
+      "Cabinet de courtage en assurance et financement. Nous construisons avec lui un portail de collecte des pièces : le client dépose ses documents et voit ce qu’il lui reste à fournir.",
     href: "https://axecime.com",
     featured: true,
   },

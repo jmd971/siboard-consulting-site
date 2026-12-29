@@ -612,13 +612,6 @@ export function Hero() {
                       Demander un état des lieux
                       <ArrowRight className="ml-1.5 h-4 w-4 transition-transform group-hover:translate-x-1" />
                     </Link>
-                    <Link
-                      href="/mission-90j"
-                      className="group inline-flex h-12 min-h-11 items-center justify-center gap-1.5 rounded-sm border border-rule-strong px-6 text-base font-medium text-foreground transition-colors hover:bg-foreground hover:text-background"
-                    >
-                      Mission 90J
-                      <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-                    </Link>
                   </motion.div>
 
                   <motion.div

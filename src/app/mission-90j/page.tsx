@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
-import { CTABanner } from "@/components/shared/CTABanner";
 import { FaqAccordion } from "@/components/faq/FaqAccordion";
 import { faqMission90J, faqMission90JSchema } from "@/components/faq/FaqMission90J";
 import { buttonVariants } from "@/components/ui/button";
@@ -10,12 +9,12 @@ import { CTA_PRIMARY, MISSION_90J_DELIVERABLES } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Mission Croissance 90J, 10 RDV garantis",
+  title: "Mission Croissance 90J, en pause",
   description:
     "Mission commerciale done for you : LinkedIn, prospection, page web, tableau de bord. 10 rendez-vous qualifiés en 90 jours ou prolongation gratuite.",
   alternates: { canonical: "/mission-90j" },
   openGraph: {
-    title: "Mission Croissance 90J — 10 RDV B2B garantis — Siboard",
+    title: "Mission Croissance 90J, en pause · Siboard",
     description:
       "On identifie votre produit phare, on construit la mécanique commerciale et on l’exécute pendant 90 jours.",
     url: "/mission-90j",
@@ -58,13 +57,6 @@ export default function Mission90JPage() {
       <Engagements />
       <Prix />
       <Faq />
-      <CTABanner
-        eyebrow="Mission Croissance 90J"
-        title="On regarde votre offre, et on vous dit si la mission est adaptée."
-        description="Un appel de 30 minutes, sans argumentaire. Si nous ne sommes pas le bon partenaire pour votre cas, nous vous le disons franchement."
-        ctaLabel="Réserver l’appel de 30 min"
-        note="Mission réservée aux opérateurs ayant une offre B2B identifiée, en Île-de-France et dans les DOM."
-      />
     </>
   );
 }
@@ -80,8 +72,11 @@ function Hero() {
       </div>
 
       <h1 className="mt-12 max-w-3xl text-balance text-[2.25rem] font-extrabold leading-[1.05] tracking-[-0.035em] sm:text-5xl lg:text-[3.25rem]">
-        Vos premiers clients B2B, signés en 90 jours.
+        10 rendez-vous B2B qualifiés en 90 jours.
       </h1>
+      <p role="status" className="mt-6 max-w-2xl border-l-2 border-rule-strong pl-4 text-base font-semibold text-foreground">
+        Mission en pause : nous n’ouvrons pas de nouvelle mission pour le moment.
+      </p>
       <p className="prose-report mt-7 max-w-2xl text-pretty text-muted-foreground">
         Vous avez une offre solide mais ni le temps ni les compétences pour la commercialiser.
         Nous identifions votre produit phare, nous construisons toute la mécanique commerciale
@@ -106,24 +101,6 @@ function Hero() {
         Deux missions simultanées au maximum, et un seul opérateur par secteur à la fois.
       </p>
 
-      <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-        <Link
-          href={CTA_PRIMARY.href}
-          className={cn(
-            buttonVariants({ size: "lg" }),
-            "h-12 w-full rounded-sm px-6 text-base font-semibold sm:w-auto",
-          )}
-        >
-          Réserver un appel de 30 min
-          <ArrowRight className="ml-1.5 h-4 w-4" />
-        </Link>
-        <Link
-          href="#prix"
-          className="group inline-flex h-12 min-h-11 items-center justify-center gap-1.5 rounded-sm border border-rule-strong px-6 text-base font-medium text-foreground transition-colors hover:bg-foreground hover:text-background"
-        >
-          Voir le prix
-        </Link>
-      </div>
     </section>
   );
 }

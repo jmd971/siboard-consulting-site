@@ -5,6 +5,7 @@ import { ArrowRight } from "lucide-react";
 import { CTABanner } from "@/components/shared/CTABanner";
 import { buttonVariants } from "@/components/ui/button";
 import {
+  DEMARRAGE,
   FORMULE_COMPLETE,
   LOGICIEL_METIER,
   MODULES,
@@ -30,6 +31,7 @@ export default function SolutionsPage() {
   return (
     <>
       <Hero />
+      <Demarrage />
       <Socle />
       <Systemes />
       <Formule />
@@ -109,6 +111,27 @@ function Socle() {
   );
 }
 
+function Demarrage() {
+  return (
+    <section className="container-page py-14 sm:py-16">
+      <div className="max-w-2xl border-t-2 border-rule-strong pt-8">
+        <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-foreground">
+          {"Pour commencer"}
+        </p>
+        <h2 className="mt-4 text-balance text-3xl font-extrabold tracking-tight sm:text-4xl">
+          {DEMARRAGE.name} : {DEMARRAGE.subtitle}
+        </h2>
+        <p className="prose-report mt-5 text-pretty text-muted-foreground">{DEMARRAGE.description}</p>
+        <p className="mt-6 flex flex-wrap items-baseline gap-x-4 gap-y-1">
+          <span className="figure text-3xl font-semibold text-accent-strong">{DEMARRAGE.prix}</span>
+          <span className="figure text-base text-muted-foreground">{DEMARRAGE.mensuel}</span>
+        </p>
+        <p className="mt-3 text-sm text-muted-foreground">{DEMARRAGE.note}</p>
+      </div>
+    </section>
+  );
+}
+
 function Systemes() {
   return (
     <section className="container-page py-16 sm:py-20">
@@ -167,7 +190,7 @@ function Systemes() {
                 {m.preuve ? (
                   <div className="mt-7 border-l border-rule-strong pl-5">
                     <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
-                      {"Déjà fait"}
+                      {"Déjà fait et en cours"}
                     </p>
                     <p className="prose-report mt-2 text-pretty text-sm text-foreground/80">
                       {m.preuve}

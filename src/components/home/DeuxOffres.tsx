@@ -2,7 +2,6 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
 import { EnTete, Monte } from "@/components/home/Mouvement";
-import { cn } from "@/lib/utils";
 
 const OFFRES = [
   {
@@ -17,82 +16,34 @@ const OFFRES = [
     ],
     cta: { href: "/etat-des-lieux", label: "Commencer par l’état des lieux" },
   },
-  {
-    badge: "Pour les pros avec une offre B2B à activer",
-    title: "Mission Croissance 90J",
-    description:
-      "Vous avez une offre puissante mais pas le temps ni les compétences pour la commercialiser en B2B. On identifie votre produit phare, on construit la mécanique commerciale complète et on l’exécute.",
-    points: [
-      "Brief web, LinkedIn et prospection ciblée",
-      "Tableau de bord commercial partagé en temps réel",
-      "Deux réunions par mois et un compte rendu écrit",
-    ],
-    cta: { href: "/mission-90j", label: "Voir la Mission 90J" },
-  },
 ] as const;
-
-const JALONS = [
-  { j: "J1", label: "Cadrage" },
-  { j: "J30", label: "Premiers RDV" },
-  { j: "J60", label: "Accélération" },
-  { j: "J90", label: "Bilan" },
-] as const;
-
-/* Le calendrier de la Mission 90J : une vraie donnée, rendue comme une
-   échelle de rapport et non comme un schéma décoratif. */
-function Calendrier() {
-  return (
-    <div className="mt-8">
-      <ol className="grid grid-cols-4 border-t border-rule-strong">
-        {JALONS.map((jalon, i) => (
-          <li
-            key={jalon.j}
-            className={cn("pt-3", i > 0 && "border-l border-rule pl-3")}
-          >
-            <p className="figure text-sm font-semibold text-foreground">{jalon.j}</p>
-            <p className="mt-1 text-xs leading-snug text-muted-foreground">{jalon.label}</p>
-          </li>
-        ))}
-      </ol>
-      <div className="mt-6 flex items-baseline justify-between gap-4 border-t border-rule pt-4">
-        <p className="max-w-[24ch] text-pretty text-sm leading-snug text-foreground">
-          Rendez-vous qualifiés garantis, ou nous continuons sans facturer
-        </p>
-        <p className="figure shrink-0 text-3xl font-semibold text-accent-strong">10</p>
-      </div>
-    </div>
-  );
-}
 
 export function DeuxOffres() {
   return (
     <section className="container-page py-16 sm:py-20">
       <EnTete>
         <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-foreground">
-          02 — Deux chemins
+          02 — La méthode
         </p>
-        <p className="text-[11px] text-muted-foreground">Un seul objectif</p>
+        <p className="text-[11px] text-muted-foreground">Un seul interlocuteur</p>
       </EnTete>
 
       <Monte className="mt-12 max-w-2xl">
         <h2 className="text-balance text-3xl font-extrabold tracking-tight sm:text-4xl">
-          Faire entrer plus de clients, sans dépendre de la chance.
+          On regarde, on installe, on suit.
         </h2>
         <p className="prose-report mt-5 text-pretty text-muted-foreground">
-          Un cabinet analyse et vous laisse un rapport. Une agence installe sans avoir regardé.
-          Nous faisons les deux gestes, et c&apos;est la même personne qui signe le constat et qui
-          construit la réponse.
+          Nous suivons le parcours réel de votre activité et chiffrons ce qui se perd. Nous
+          installons ensuite ce que le constat a désigné, puis nous le suivons avec vous. La même
+          personne signe le constat et construit la réponse.
         </p>
       </Monte>
 
-      <div className="mt-14 grid gap-x-12 gap-y-14 md:grid-cols-2">
+      <div className="mt-14 grid gap-x-12 gap-y-14 max-w-2xl">
         {OFFRES.map((offre, i) => (
           <article
             key={offre.title}
-            className={cn(
-              "border-t-2 border-rule-strong pt-8",
-              i > 0 && "md:border-l md:border-l-rule md:pl-12",
-            )}
+            className="border-t-2 border-rule-strong pt-8"
           >
             <Monte delai={i * 0.15}>
             <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
@@ -115,8 +66,6 @@ export function DeuxOffres() {
                 </li>
               ))}
             </ul>
-
-            {i === 1 ? <Calendrier /> : null}
 
             <div className="mt-8">
               <Link

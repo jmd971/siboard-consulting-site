@@ -199,7 +199,7 @@ function Tarifs() {
       </ol>
 
       <p className="prose-report mt-8 max-w-2xl text-pretty text-sm text-muted-foreground">
-        {"Prix hors taxes, TVA DOM 8,5 %. Le diagnostic n’est pas déduit d’une éventuelle installation : c’est une prestation à part entière, dont le livrable reste votre propriété."}
+        {"Prix hors taxes, TVA DOM 8,5 %. L’état des lieux est une prestation à part entière, dont le livrable reste votre propriété. Pour une TPE, 950 € HT sont déduits de l’installation si vous la signez dans les 30 jours suivant la restitution."}
       </p>
     </section>
   );
